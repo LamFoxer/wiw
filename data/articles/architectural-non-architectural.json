@@ -1,0 +1,11 @@
+{
+  "slug": "architectural-non-architectural",
+  "title": "Архитектурный взгляд на неархитектурные объекты",
+  "cover": "./images/cover1.jpg",
+  "coverTone": "blueprint",
+  "date": "2025-01-03",
+  "tags": ["сайты", "айдентика", "интерфейсы"],
+  "category": "Интерфейсы",
+  "featured": true,
+  "blocks": []
+}

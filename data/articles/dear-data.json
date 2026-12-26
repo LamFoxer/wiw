@@ -1,8 +1,9 @@
 {
-  "slug": "typographic-posters",
+  "slug": "dear-data",
   "title": "От вау-эффекта к выбору: главная Typographic Posters",
+  "cover": "./images/cover2.jpg",
   "coverTone": "type",
-  "date": "2026-11-26",
+  "date": "2025-01-09",
   "tags": ["типографика", "плакаты", "сайты"],
   "category": "Типографика",
   "featured": true,

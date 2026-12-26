@@ -1,5 +1,6 @@
 const logo = `
-  <img src="./images/logo.svg" alt="">`
+  <img src="images/logo.svg" alt="Логотип">
+`
 
 export function renderHeader() {
   return `
