@@ -1,0 +1,9 @@
+{
+  "articles": [
+    "./data/articles/frostpunk-2.json",
+    "./data/articles/deformation-of-ierogliph.json",
+    "./data/articles/invasion-of-typography-in-environment.json",
+    "./data/articles/architectural-non-architectural.json",
+    "./data/articles/dear-data.json"
+  ]
+}
