@@ -630,10 +630,10 @@ img {
   .article-meta-line {
     font-size: 14px;
   }
-  .article-card--upcoming {
-    cursor: default;
-  }
-  .article-card--upcoming:hover .article-card__cover img {
-    transform: none;
-  }
+}
+.article-card--upcoming {
+  cursor: default;
+}
+.article-card--upcoming:hover .article-card__cover img {
+  transform: none;
 }
