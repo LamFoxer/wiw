@@ -7,5 +7,7 @@
   "tags": ["сайты", "фотография", "айдентика"],
   "category": "Графический дизайн",
   "featured": true,
+  "upcoming": true,
+  "upcomingOrder": 2,
   "blocks": []
 }

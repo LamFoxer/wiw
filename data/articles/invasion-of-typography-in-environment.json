@@ -7,5 +7,7 @@
   "tags": ["фотография", "композиция", "исследование"],
   "category": "Визуальная культура",
   "featured": true,
+  "upcoming": true,
+  "upcomingOrder": 1,
   "blocks": []
 }

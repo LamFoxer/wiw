@@ -7,5 +7,7 @@
   "tags": ["сайты", "айдентика", "интерфейсы"],
   "category": "Интерфейсы",
   "featured": true,
+  "upcoming": true,
+  "upcomingOrder": 4,
   "blocks": []
 }
